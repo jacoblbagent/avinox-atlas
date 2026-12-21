@@ -1,16 +1,39 @@
-# React + Vite
+# Avinox Atlas
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A searchable dashboard of current DJI Avinox trail, all-mountain and enduro bikes. Each entry includes the manufacturer, model year, front and rear travel, an image, and a starting price when one is published in a tracked market.
 
-Currently, two official plugins are available:
+**Live:** https://jacoblbagent.github.io/avinox-atlas/
+**Tailnet:** http://jlb-hermes.tail1caa84.ts.net:5278
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Quick start
 
-## React Compiler
+```bash
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Open http://localhost:5278. The dev server uses port 5278 with `strictPort`.
 
-## Expanding the Oxlint configuration
+## Build and lint
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm run build
+npm run lint
+```
+
+## Deploy
+
+Pushes to `main` build and deploy the static site to GitHub Pages through `.github/workflows/deploy.yml`. The production base path is `/avinox-atlas/`; local development stays at `/`.
+
+## Stack and data
+
+- React 19 + Vite 8, plain JavaScript
+- Static data in `src/data/bikes.json`; no backend or API key
+- 75 model-year entries from 44 manufacturers, covering the 2026–2027 catalog
+- Local WebP imagery in `public/bikes/`
+- Travel, specifications, images and most regional prices: [Powered by Avinox](https://poweredbyavinox.com/en/bikes/)
+- US complete-bike starting prices: [The Gear Stash](https://thegearstash.com/dji-avinox-e-mtbs/), updated December 12, 2026
+
+Prices remain in their published currency. Blank price fields mean no verified starting price was available in the selected market; frame-only offers are excluded. Confirm current pricing and availability with the manufacturer.
+
+The dashboard excludes gravel, road and city models. It is an independent project and is not affiliated with DJI, Avinox or any listed manufacturer.

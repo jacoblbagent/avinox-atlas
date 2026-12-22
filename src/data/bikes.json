@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-22",
   "scope": "Current trail, all-mountain and enduro models in the 2026–2027 catalog",
   "sources": [
     {
@@ -96,26 +96,6 @@
       }
     },
     {
-      "id": "apache-eagle-2-avinox-2026",
-      "manufacturer": "Apache",
-      "model": "Eagle 2 Avinox",
-      "year": 2026,
-      "category": "Enduro",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 160,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/apache-eagle-2-avinox-2026.webp",
-      "imageAlt": "Apache Eagle 2 Avinox",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/apache-eagle-2-avinox-2026/",
-      "manufacturerUrl": "https://apache-bike.cz/eagle-2",
-      "prices": {}
-    },
-    {
       "id": "ari-wire-peak-3-0-2026",
       "manufacturer": "Ari",
       "model": "Wire Peak 3.0",
@@ -140,74 +120,6 @@
           "sourceId": 2
         }
       }
-    },
-    {
-      "id": "atherton-s-170e-2026",
-      "manufacturer": "Atherton",
-      "model": "S.170E",
-      "year": 2026,
-      "category": "Enduro",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 180,
-      "rearTravel": 170,
-      "suspension": "Full suspension",
-      "battery": "700 Wh",
-      "wheels": "Mixed (29\" / 27.5\")",
-      "image": "/bikes/atherton-s-170e-2026.webp",
-      "imageAlt": "Atherton S.170E",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/atherton-s-170e-2026/",
-      "manufacturerUrl": "https://www.athertonbikes.com/bike/emtb.html",
-      "prices": {
-        "GB": {
-          "amount": 6999,
-          "currency": "GBP",
-          "sourceId": 1
-        }
-      }
-    },
-    {
-      "id": "berria-nexxen-2027",
-      "manufacturer": "Berria",
-      "model": "Nexxen",
-      "year": 2027,
-      "category": "All-mountain",
-      "motors": [
-        "M2",
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 150,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/berria-nexxen-2027.webp",
-      "imageAlt": "Berria Nexxen",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/berria-nexxen-2027/",
-      "manufacturerUrl": "https://berriabikes.com/en/collections/ebike-montana-nexxen",
-      "prices": {}
-    },
-    {
-      "id": "berria-nexxen-max-2027",
-      "manufacturer": "Berria",
-      "model": "Nexxen MAX",
-      "year": 2027,
-      "category": "All-mountain",
-      "motors": [
-        "M2",
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 150,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/berria-nexxen-max-2027.webp",
-      "imageAlt": "Berria Nexxen MAX",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/berria-nexxen-max-2027/",
-      "manufacturerUrl": "https://berriabikes.com/en/collections/ebike-montana-nexxen",
-      "prices": {}
     },
     {
       "id": "bh-ilynx-dl-enduro-160-2027",
@@ -395,26 +307,6 @@
           "sourceId": 2
         }
       }
-    },
-    {
-      "id": "conway-ryvon-2027",
-      "manufacturer": "Conway",
-      "model": "Ryvon",
-      "year": 2027,
-      "category": "Enduro",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 160,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "Mixed (29\" / 27.5\")",
-      "image": "/bikes/conway-ryvon-2027.webp",
-      "imageAlt": "Conway Ryvon",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/conway-ryvon-2027/",
-      "manufacturerUrl": "https://www.conway-bikes.com/en/e-bikes/e-mountainbike/ryvon-avinox/",
-      "prices": {}
     },
     {
       "id": "corratec-e-power-rs-c-2027",
@@ -723,26 +615,6 @@
       "prices": {}
     },
     {
-      "id": "lee-cougan-flo-2026",
-      "manufacturer": "Lee Cougan",
-      "model": "Flö",
-      "year": 2026,
-      "category": "Enduro",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 160,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "Mixed (29\" / 27.5\") / 29\"",
-      "image": "/bikes/lee-cougan-flo-2026.webp",
-      "imageAlt": "Lee Cougan Flö",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/lee-cougan-flo-2026/",
-      "manufacturerUrl": "https://leecougan.com/en/bikes/e-bikes/flo",
-      "prices": {}
-    },
-    {
       "id": "massi-amper-2027",
       "manufacturer": "Massi",
       "model": "Amper",
@@ -760,147 +632,6 @@
       "imageAlt": "Massi Amper",
       "catalogUrl": "https://poweredbyavinox.com/en/bikes/massi-amper-2027/",
       "manufacturerUrl": "https://www.massi.bike/en/product/e-bike-massi-amper-29-team-800wh-gb/",
-      "prices": {}
-    },
-    {
-      "id": "maxx-fab-4-ela-2026",
-      "manufacturer": "MAXX",
-      "model": "FAB.4 ELA",
-      "year": 2026,
-      "category": "Enduro",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 160,
-      "suspension": "Full suspension",
-      "battery": "600 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/maxx-fab-4-ela-2026.webp",
-      "imageAlt": "MAXX FAB.4 ELA",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/maxx-fab-4-ela-2026/",
-      "manufacturerUrl": "https://www.maxx.de/en/bikes/e-mtb/fab4_ela/",
-      "prices": {}
-    },
-    {
-      "id": "megamo-reason-air-al-2027",
-      "manufacturer": "Megamo",
-      "model": "Reason Air AL",
-      "year": 2027,
-      "category": "Trail",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 140,
-      "rearTravel": 140,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/megamo-reason-air-al-2027.webp",
-      "imageAlt": "Megamo Reason Air AL",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/megamo-reason-air-al-2027/",
-      "manufacturerUrl": "https://www.megamo.com/en/e-bike/e-full-suspension/reason",
-      "prices": {}
-    },
-    {
-      "id": "megamo-reason-air-crb-2027",
-      "manufacturer": "Megamo",
-      "model": "Reason Air CRB",
-      "year": 2027,
-      "category": "Trail",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 140,
-      "rearTravel": 140,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/megamo-reason-air-crb-2027.webp",
-      "imageAlt": "Megamo Reason Air CRB",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/megamo-reason-air-crb-2027/",
-      "manufacturerUrl": "https://www.megamo.com/en/e-bike/e-full-suspension/reason",
-      "prices": {}
-    },
-    {
-      "id": "megamo-reason-al-2027",
-      "manufacturer": "Megamo",
-      "model": "Reason AL",
-      "year": 2027,
-      "category": "Enduro",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 160,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/megamo-reason-al-2027.webp",
-      "imageAlt": "Megamo Reason AL",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/megamo-reason-al-2027/",
-      "manufacturerUrl": "https://www.megamo.com/en/e-bike/e-full-suspension/reason",
-      "prices": {}
-    },
-    {
-      "id": "megamo-reason-crb-2027",
-      "manufacturer": "Megamo",
-      "model": "Reason CRB",
-      "year": 2027,
-      "category": "Enduro",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 160,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/megamo-reason-crb-2027.webp",
-      "imageAlt": "Megamo Reason CRB",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/megamo-reason-crb-2027/",
-      "manufacturerUrl": "https://www.megamo.com/en/e-bike/e-full-suspension/reason",
-      "prices": {}
-    },
-    {
-      "id": "megamo-ryal-2027",
-      "manufacturer": "Megamo",
-      "model": "Ryal",
-      "year": 2027,
-      "category": "Enduro",
-      "motors": [
-        "M2",
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 160,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/megamo-ryal-2027.webp",
-      "imageAlt": "Megamo Ryal",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/megamo-ryal-2027/",
-      "manufacturerUrl": "https://www.megamo.com/en/e-bike/e-full-suspension/ryal",
-      "prices": {}
-    },
-    {
-      "id": "mmr-lyth-2026",
-      "manufacturer": "MMR",
-      "model": "Lyth",
-      "year": 2026,
-      "category": "Enduro",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 160,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/mmr-lyth-2026.webp",
-      "imageAlt": "MMR Lyth",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/mmr-lyth-2026/",
-      "manufacturerUrl": "https://mmrbikes.com/en/pages/new-mmr-lyth-avinox",
       "prices": {}
     },
     {
@@ -1006,46 +737,6 @@
           "sourceId": 1
         }
       }
-    },
-    {
-      "id": "olympia-hekton-160-2026",
-      "manufacturer": "Olympia",
-      "model": "Hekton 160",
-      "year": 2026,
-      "category": "Enduro",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 160,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\" / Mixed (29\" / 27.5\")",
-      "image": "/bikes/olympia-hekton-160-2026.webp",
-      "imageAlt": "Olympia Hekton 160",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/olympia-hekton-160-2026/",
-      "manufacturerUrl": "https://www.olympiacicli.it/en/products/hekton-160/",
-      "prices": {}
-    },
-    {
-      "id": "olympia-hekton-180-2026",
-      "manufacturer": "Olympia",
-      "model": "Hekton 180",
-      "year": 2026,
-      "category": "Enduro",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 180,
-      "rearTravel": 180,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "Mixed (29\" / 27.5\") / 29\"",
-      "image": "/bikes/olympia-hekton-180-2026.webp",
-      "imageAlt": "Olympia Hekton 180",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/olympia-hekton-180-2026/",
-      "manufacturerUrl": "https://www.olympiacicli.it/en/products/hekton-180/",
-      "prices": {}
     },
     {
       "id": "orange-phase-avinox-2026",
@@ -1195,60 +886,6 @@
       "prices": {}
     },
     {
-      "id": "raymon-durok-2027",
-      "manufacturer": "Raymon",
-      "model": "Durok",
-      "year": 2027,
-      "category": "All-mountain",
-      "motors": [
-        "M2",
-        "M2S"
-      ],
-      "frontTravel": 150,
-      "rearTravel": 150,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/raymon-durok-2027.webp",
-      "imageAlt": "Raymon Durok",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/raymon-durok-2027/",
-      "manufacturerUrl": "https://www.raymon-bicycles.com/en/durok/",
-      "prices": {
-        "DE": {
-          "amount": 3999,
-          "currency": "EUR",
-          "sourceId": 1
-        }
-      }
-    },
-    {
-      "id": "raymon-tarok-2027",
-      "manufacturer": "Raymon",
-      "model": "Tarok",
-      "year": 2027,
-      "category": "Enduro",
-      "motors": [
-        "M2",
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 150,
-      "suspension": "Full suspension",
-      "battery": "700 Wh",
-      "wheels": "Mixed (29\" / 27.5\")",
-      "image": "/bikes/raymon-tarok-2027.webp",
-      "imageAlt": "Raymon Tarok",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/raymon-tarok-2027/",
-      "manufacturerUrl": "https://www.raymon-bicycles.com/en/tarok-ultra-29-27-5-x-m-12s-s1000-axs-p4159/",
-      "prices": {
-        "DE": {
-          "amount": 5299,
-          "currency": "EUR",
-          "sourceId": 1
-        }
-      }
-    },
-    {
       "id": "revel-rerun-2027",
       "manufacturer": "Revel",
       "model": "ReRun",
@@ -1275,108 +912,6 @@
       }
     },
     {
-      "id": "rotwild-r-ex-2026",
-      "manufacturer": "Rotwild",
-      "model": "R.EX",
-      "year": 2026,
-      "category": "All-mountain",
-      "motors": [
-        "M1"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 150,
-      "suspension": "Full suspension",
-      "battery": "864 Wh",
-      "wheels": "Mixed (29\" / 27.5\")",
-      "image": "/bikes/rotwild-r-ex-2026.webp",
-      "imageAlt": "Rotwild R.EX",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/rotwild-r-ex-2026/",
-      "manufacturerUrl": "https://www.rotwild.com/en/r-ex-my26",
-      "prices": {}
-    },
-    {
-      "id": "rotwild-r-ex-2027",
-      "manufacturer": "Rotwild",
-      "model": "R.EX",
-      "year": 2027,
-      "category": "All-mountain",
-      "motors": [
-        "M2",
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 150,
-      "suspension": "Full suspension",
-      "battery": "864 Wh",
-      "wheels": "Mixed (29\" / 27.5\")",
-      "image": "/bikes/rotwild-r-ex-2027.webp",
-      "imageAlt": "Rotwild R.EX",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/rotwild-r-ex-2027/",
-      "manufacturerUrl": "https://www.rotwild.com/en/r-ex",
-      "prices": {}
-    },
-    {
-      "id": "rotwild-r-exc-2026",
-      "manufacturer": "Rotwild",
-      "model": "R.EXC",
-      "year": 2026,
-      "category": "Enduro",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 170,
-      "rearTravel": 160,
-      "suspension": "Full suspension",
-      "battery": "864 Wh",
-      "wheels": "Mixed (29\" / 27.5\") / 29\"",
-      "image": "/bikes/rotwild-r-exc-2026.webp",
-      "imageAlt": "Rotwild R.EXC",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/rotwild-r-exc-2026/",
-      "manufacturerUrl": "https://www.rotwild.com/en/r-exc-my26",
-      "prices": {}
-    },
-    {
-      "id": "rotwild-r-exc-2027",
-      "manufacturer": "Rotwild",
-      "model": "R.EXC",
-      "year": 2027,
-      "category": "Enduro",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 170,
-      "rearTravel": 160,
-      "suspension": "Full suspension",
-      "battery": "864 Wh",
-      "wheels": "Mixed (29\" / 27.5\") / 29\"",
-      "image": "/bikes/rotwild-r-exc-2027.webp",
-      "imageAlt": "Rotwild R.EXC",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/rotwild-r-exc-2027/",
-      "manufacturerUrl": "https://www.rotwild.com/en/r-exc",
-      "prices": {}
-    },
-    {
-      "id": "rotwild-r-xx-2027",
-      "manufacturer": "Rotwild",
-      "model": "R.XX",
-      "year": 2027,
-      "category": "All-mountain",
-      "motors": [
-        "M2",
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 150,
-      "suspension": "Full suspension",
-      "battery": "700 Wh",
-      "wheels": "Mixed (29\" / 27.5\") / 29\"",
-      "image": "/bikes/rotwild-r-xx-2027.webp",
-      "imageAlt": "Rotwild R.XX",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/rotwild-r-xx-2027/",
-      "manufacturerUrl": "https://www.rotwild.com/en/r-xx",
-      "prices": {}
-    },
-    {
       "id": "scott-voltage-le-2027",
       "manufacturer": "Scott",
       "model": "Voltage LE",
@@ -1394,46 +929,6 @@
       "imageAlt": "Scott Voltage LE",
       "catalogUrl": "https://poweredbyavinox.com/en/bikes/scott-voltage-le-2027/",
       "manufacturerUrl": "https://www.scott-sports.com/global/en/product/scott-voltage-launch-edition-bike",
-      "prices": {}
-    },
-    {
-      "id": "steppenwolf-tundra-2027",
-      "manufacturer": "Steppenwolf",
-      "model": "Tundra",
-      "year": 2027,
-      "category": "All-mountain",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 160,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/steppenwolf-tundra-2027.webp",
-      "imageAlt": "Steppenwolf Tundra",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/steppenwolf-tundra-2027/",
-      "manufacturerUrl": "https://steppenwolf-bicycles.com/en/#tundra",
-      "prices": {}
-    },
-    {
-      "id": "steppenwolf-tycoon-2027",
-      "manufacturer": "Steppenwolf",
-      "model": "Tycoon",
-      "year": 2027,
-      "category": "Enduro",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 170,
-      "rearTravel": 170,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/steppenwolf-tycoon-2027.webp",
-      "imageAlt": "Steppenwolf Tycoon",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/steppenwolf-tycoon-2027/",
-      "manufacturerUrl": "https://steppenwolf-bicycles.com/en/#tycoon",
       "prices": {}
     },
     {
@@ -1455,33 +950,6 @@
       "catalogUrl": "https://poweredbyavinox.com/en/bikes/storck-e-drenalin-3-m2s-2026/",
       "manufacturerUrl": "https://www.storck-bikes.com/en/e-drenalin.3-M2S/R172876040",
       "prices": {}
-    },
-    {
-      "id": "sunn-drone-2027",
-      "manufacturer": "SUNN",
-      "model": "Drone",
-      "year": 2027,
-      "category": "All-mountain",
-      "motors": [
-        "M2",
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 140,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/sunn-drone-2027.webp",
-      "imageAlt": "SUNN Drone",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/sunn-drone-2027/",
-      "manufacturerUrl": "https://www.sunn.fr/en/drone-finest-en/",
-      "prices": {
-        "FR": {
-          "amount": 3999,
-          "currency": "EUR",
-          "sourceId": 1
-        }
-      }
     },
     {
       "id": "teewing-flux-one-2026",
@@ -1544,26 +1012,6 @@
       "prices": {}
     },
     {
-      "id": "torpado-amb-x-2027",
-      "manufacturer": "Torpado",
-      "model": "AMB-X",
-      "year": 2027,
-      "category": "Enduro",
-      "motors": [
-        "M2S"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 150,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/torpado-amb-x-2027.webp",
-      "imageAlt": "Torpado AMB-X",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/torpado-amb-x-2027/",
-      "manufacturerUrl": "https://www.torpado.com/en/bicycle/amb-x-avinox-m2s-150nm-800-wh/",
-      "prices": {}
-    },
-    {
       "id": "unno-mith-2026",
       "manufacturer": "Unno",
       "model": "Mith",
@@ -1618,59 +1066,6 @@
       "catalogUrl": "https://poweredbyavinox.com/en/bikes/velduro-rogue-2026/",
       "manufacturerUrl": "https://www.velduro.com/products/velduro-rogue-r-m2s-emtb",
       "prices": {}
-    },
-    {
-      "id": "whistle-axr-2027",
-      "manufacturer": "Whistle",
-      "model": "AXR",
-      "year": 2027,
-      "category": "Enduro",
-      "motors": [
-        "M2",
-        "M2S"
-      ],
-      "frontTravel": 170,
-      "rearTravel": 160,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/whistle-axr-2027.webp",
-      "imageAlt": "Whistle AXR",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/whistle-axr-2027/",
-      "manufacturerUrl": "https://www.whistlebikes.com/prodotti/axr-c10-7",
-      "prices": {
-        "IT": {
-          "amount": 4449,
-          "currency": "EUR",
-          "sourceId": 1
-        }
-      }
-    },
-    {
-      "id": "whistle-axr-ra-2027",
-      "manufacturer": "Whistle",
-      "model": "AXR RA",
-      "year": 2027,
-      "category": "Enduro",
-      "motors": [
-        "M2"
-      ],
-      "frontTravel": 160,
-      "rearTravel": 160,
-      "suspension": "Full suspension",
-      "battery": "800 Wh",
-      "wheels": "29\"",
-      "image": "/bikes/whistle-axr-ra-2027.webp",
-      "imageAlt": "Whistle AXR RA",
-      "catalogUrl": "https://poweredbyavinox.com/en/bikes/whistle-axr-ra-2027/",
-      "manufacturerUrl": "https://www.whistlebikes.com/prodotti/axr-ra5-7",
-      "prices": {
-        "IT": {
-          "amount": 3699,
-          "currency": "EUR",
-          "sourceId": 1
-        }
-      }
     },
     {
       "id": "whyte-karve-2026",

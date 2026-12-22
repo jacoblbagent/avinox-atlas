@@ -29,7 +29,7 @@ Pushes to `main` build and deploy the static site to GitHub Pages through `.gith
 
 - React 19 + Vite 8, plain JavaScript
 - Static data in `src/data/bikes.json`; no backend or API key
-- 75 model-year entries from 44 manufacturers, covering the 2026–2027 catalog
+- 47 model-year entries from 29 manufacturers (US-sold brands), covering the 2026–2027 catalog
 - Local WebP imagery in `public/bikes/`
 - Travel, specifications, images and most regional prices: [Powered by Avinox](https://poweredbyavinox.com/en/bikes/)
 - US complete-bike starting prices: [The Gear Stash](https://thegearstash.com/dji-avinox-e-mtbs/), updated December 12, 2026
